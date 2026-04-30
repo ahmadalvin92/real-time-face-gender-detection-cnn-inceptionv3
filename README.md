@@ -30,8 +30,8 @@ An end-to-end real-time face gender detection system built using **Convolutional
 
 ```
 .
-├── app.py
-├── requirements.txt
+├── app_gender2.py
+├── Program Model.ipynb
 ├── model/
 │   └── (downloaded ONNX model)
 └── README.md
