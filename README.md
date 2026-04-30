@@ -130,8 +130,8 @@ cnn, deep-learning, computer-vision, opencv, mediapipe, onnx, gender-detection
 
 **Ahmad Alvin Griffin**
 
-* GitHub: https://github.com/your-username
-* LinkedIn: https://linkedin.com/in/your-link
+* GitHub: https://github.com/ahmadalvin92
+* LinkedIn: https://linkedin.com/in/ahmad-alvin-griffin
 
 ---
 
